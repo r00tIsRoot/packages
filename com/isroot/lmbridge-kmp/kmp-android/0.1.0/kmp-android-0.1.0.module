@@ -1,0 +1,205 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../kmp/0.1.0/kmp-0.1.0.module",
+    "group": "com.isroot.lmbridge-kmp",
+    "module": "kmp",
+    "version": "0.1.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-kmp-release.aar",
+          "url": "kmp-android-0.1.0.aar",
+          "size": 178292,
+          "sha512": "9ec17f8459c549c64fe1cffe7798911b37e5fe89d7c774948cbefbbeac76a1c8ef18cbb9a59c1acf2ab5efc294ff6c7f5814860e230745f127c92328464b8812",
+          "sha256": "e833bb3af9b2189d82c0e96b11b6a743a539c7f085c3952bd9f16a092dce5b14",
+          "sha1": "f242ccfc4a883296e89aedb5346fc134ab4fbd75",
+          "md5": "0d15295f58a271ff2c46f6f82e80e3de"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.google.ai.edge.litertlm",
+          "module": "litertlm-android",
+          "version": {
+            "requires": "0.18.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.8.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-kmp-release.aar",
+          "url": "kmp-android-0.1.0.aar",
+          "size": 178292,
+          "sha512": "9ec17f8459c549c64fe1cffe7798911b37e5fe89d7c774948cbefbbeac76a1c8ef18cbb9a59c1acf2ab5efc294ff6c7f5814860e230745f127c92328464b8812",
+          "sha256": "e833bb3af9b2189d82c0e96b11b6a743a539c7f085c3952bd9f16a092dce5b14",
+          "sha1": "f242ccfc4a883296e89aedb5346fc134ab4fbd75",
+          "md5": "0d15295f58a271ff2c46f6f82e80e3de"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "lmbridge-kmp-android-0.1.0-sources.jar",
+          "url": "kmp-android-0.1.0-sources.jar",
+          "size": 45916,
+          "sha512": "0dbf97a259cded91204162832c9b55aa62f0f3bd558a2f34a1bb4df6255e2addd29d225d2d79b12ed57ad7dba0dc1fef07ef676a0993429b34607ac3155dc3e7",
+          "sha256": "d8105072a23f13767808a2a41b57878a0801aaef167f5a5900013d357f3ab0b1",
+          "sha1": "4509d161784e59fdd7678d68bb1ebc8712d7fd0f",
+          "md5": "fad977d240237610b02a74fdd792c747"
+        }
+      ]
+    }
+  ]
+}
