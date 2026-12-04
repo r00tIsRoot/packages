@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../kmp/0.2.1/kmp-0.2.1.module",
+    "group": "com.isroot.lmbridge-kmp",
+    "module": "kmp",
+    "version": "0.2.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "desktopApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot.lmbridge-kmp",
+          "module": "kmp-core",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-kmp-desktop-0.2.1.jar",
+          "url": "kmp-desktop-0.2.1.jar",
+          "size": 140162,
+          "sha512": "94957c77f9c6c2da8734e56e248b71cf7baa00085ad51efe61158cd05cace5238daf788c81d4c3e2b394b4806d13ed6eeef07dfd4a7546e01ebb7ee2a6aba99e",
+          "sha256": "53305e726209745aa94762d9af4340f5611f63129e65c60a3ea90ed2256be43a",
+          "sha1": "db17325a7304b29fab9e71c3afd8b94474dd3765",
+          "md5": "93bbcc496013e733e6c593e26095c454"
+        }
+      ]
+    },
+    {
+      "name": "desktopRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot.lmbridge-kmp",
+          "module": "kmp-core",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.google.ai.edge.litertlm",
+          "module": "litertlm-jvm",
+          "version": {
+            "requires": "0.18.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-kmp-desktop-0.2.1.jar",
+          "url": "kmp-desktop-0.2.1.jar",
+          "size": 140162,
+          "sha512": "94957c77f9c6c2da8734e56e248b71cf7baa00085ad51efe61158cd05cace5238daf788c81d4c3e2b394b4806d13ed6eeef07dfd4a7546e01ebb7ee2a6aba99e",
+          "sha256": "53305e726209745aa94762d9af4340f5611f63129e65c60a3ea90ed2256be43a",
+          "sha1": "db17325a7304b29fab9e71c3afd8b94474dd3765",
+          "md5": "93bbcc496013e733e6c593e26095c454"
+        }
+      ]
+    },
+    {
+      "name": "desktopSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "lmbridge-kmp-desktop-0.2.1-sources.jar",
+          "url": "kmp-desktop-0.2.1-sources.jar",
+          "size": 36680,
+          "sha512": "efc72116a2dcbe25b127870d1e74273737b77ce8622fa02eb01d408447ecda0140cbfe2cf393b87e33a0c27df96bc097602eb5e1e797408f9b90d25661038d87",
+          "sha256": "36fba67910a378598b40293e1df59eb60a7b771de1c804e46b986916378cc15e",
+          "sha1": "ac42e8d8cefa7e39d33190cddd4e2bebd8f8e138",
+          "md5": "ab04b2b819706582fac7f50214510a0c"
+        }
+      ]
+    }
+  ]
+}

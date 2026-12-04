@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <!-- This module was also published with a richer model, Gradle metadata,  -->
+  <!-- which should be used instead. Do not delete the following line which  -->
+  <!-- is to indicate to Gradle or any Gradle module metadata file consumer  -->
+  <!-- that they should prefer consuming it instead. -->
+  <!-- do_not_remove: published-with-gradle-metadata -->
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.isroot.lmbridge-kmp</groupId>
+  <artifactId>kmp-speech-desktop</artifactId>
+  <version>0.2.1</version>
+  <name>LMBridge KMP Speech</name>
+  <description>온디바이스 VAD·음성 인식·화자 임베딩(sherpa-onnx) — Android, Desktop JVM</description>
+  <url>https://github.com/r00tIsRoot/LMBridge_KMP</url>
+  <licenses>
+    <license>
+      <name>Apache-2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0</url>
+    </license>
+  </licenses>
+  <dependencies>
+    <dependency>
+      <groupId>com.isroot.lmbridge-kmp</groupId>
+      <artifactId>kmp-core-desktop</artifactId>
+      <version>0.2.1</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlin</groupId>
+      <artifactId>kotlin-stdlib</artifactId>
+      <version>2.4.21</version>
+      <scope>compile</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.isroot.lmbridge-kmp.thirdparty</groupId>
+      <artifactId>sherpa-onnx-jvm</artifactId>
+      <version>2.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.isroot.lmbridge-kmp.thirdparty</groupId>
+      <artifactId>sherpa-onnx-native-osx-aarch64</artifactId>
+      <version>2.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.isroot.lmbridge-kmp.thirdparty</groupId>
+      <artifactId>sherpa-onnx-native-osx-x64</artifactId>
+      <version>2.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.isroot.lmbridge-kmp.thirdparty</groupId>
+      <artifactId>sherpa-onnx-native-linux-x64</artifactId>
+      <version>2.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.isroot.lmbridge-kmp.thirdparty</groupId>
+      <artifactId>sherpa-onnx-native-linux-aarch64</artifactId>
+      <version>2.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>com.isroot.lmbridge-kmp.thirdparty</groupId>
+      <artifactId>sherpa-onnx-native-win-x64</artifactId>
+      <version>2.0.1</version>
+      <scope>runtime</scope>
+    </dependency>
+  </dependencies>
+</project>

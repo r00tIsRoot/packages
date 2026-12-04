@@ -1,0 +1,163 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../kmp-speech/0.2.1/kmp-speech-0.2.1.module",
+    "group": "com.isroot.lmbridge-kmp",
+    "module": "kmp-speech",
+    "version": "0.2.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot.lmbridge-kmp",
+          "module": "kmp-core",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-kmp-speech-release.aar",
+          "url": "kmp-speech-android-0.2.1.aar",
+          "size": 75220,
+          "sha512": "bbdef5c40c01be17cd478815bc6b9980f32ddb583e5821bcae760c933990ee3ff71f4d15061f8193775a0282918ff413c9c80e8dee5bd22f1787ba5c8af0fcc6",
+          "sha256": "b0dc59322a8489891466de81b8ad29d772b9dda4d42a26432cb584e152b00cf3",
+          "sha1": "d83b591e7ddbbb33e09c907f1ca24b97179fbceb",
+          "md5": "e322ee869ade277cdcb6829db5c21c8c"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-android",
+          "version": {
+            "requires": "2.0.1"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp",
+          "module": "kmp-core",
+          "version": {
+            "requires": "0.2.1"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-kmp-speech-release.aar",
+          "url": "kmp-speech-android-0.2.1.aar",
+          "size": 75220,
+          "sha512": "bbdef5c40c01be17cd478815bc6b9980f32ddb583e5821bcae760c933990ee3ff71f4d15061f8193775a0282918ff413c9c80e8dee5bd22f1787ba5c8af0fcc6",
+          "sha256": "b0dc59322a8489891466de81b8ad29d772b9dda4d42a26432cb584e152b00cf3",
+          "sha1": "d83b591e7ddbbb33e09c907f1ca24b97179fbceb",
+          "md5": "e322ee869ade277cdcb6829db5c21c8c"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "lmbridge-kmp-speech-android-0.2.1-sources.jar",
+          "url": "kmp-speech-android-0.2.1-sources.jar",
+          "size": 17729,
+          "sha512": "a4c1b9046eb42ebe9bfaaf87a8ee8ad0456bdc4e90e4c8eabb25c63d917746922ecbb2356bb51287892dbb4c6e5a81e708ae168f0fe5af13e33d18d11953fa24",
+          "sha256": "144f4875be7b9dd0d6dd296ca04ee2fc35c050729b58f47177c53d6a8c726a32",
+          "sha1": "4feffb608e2cadf2a2078f5eb5c54ed93847999d",
+          "md5": "922328c0dbe952adcef92642a9293458"
+        }
+      ]
+    }
+  ]
+}

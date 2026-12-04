@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../kmp-speech/0.2.1/kmp-speech-0.2.1.module",
+    "group": "com.isroot.lmbridge-kmp",
+    "module": "kmp-speech",
+    "version": "0.2.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "desktopApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot.lmbridge-kmp",
+          "module": "kmp-core",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-kmp-speech-desktop-0.2.1.jar",
+          "url": "kmp-speech-desktop-0.2.1.jar",
+          "size": 80116,
+          "sha512": "819443de41ce762b72b51549016cc772fc3ae7d5c59dac19bde85eb8f4e851cb154e6f3d542c2501078b290a5a7caa2222d3d14213b3c77a2f9dc1f2eec040ce",
+          "sha256": "2d1e8e5ba19d6ff2c3854cb2460e080e47ffc06f38199d7393c5a3fe14c94cba",
+          "sha1": "68a1c6e8b5e0118b4e2183823a557e75082d96d3",
+          "md5": "75f140bc53cff1e3a805e2396d37ed56"
+        }
+      ]
+    },
+    {
+      "name": "desktopRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot.lmbridge-kmp",
+          "module": "kmp-core",
+          "version": {
+            "requires": "0.2.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-jvm",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-native-osx-aarch64",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-native-osx-x64",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-native-linux-x64",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-native-linux-aarch64",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-native-win-x64",
+          "version": {
+            "requires": "2.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-kmp-speech-desktop-0.2.1.jar",
+          "url": "kmp-speech-desktop-0.2.1.jar",
+          "size": 80116,
+          "sha512": "819443de41ce762b72b51549016cc772fc3ae7d5c59dac19bde85eb8f4e851cb154e6f3d542c2501078b290a5a7caa2222d3d14213b3c77a2f9dc1f2eec040ce",
+          "sha256": "2d1e8e5ba19d6ff2c3854cb2460e080e47ffc06f38199d7393c5a3fe14c94cba",
+          "sha1": "68a1c6e8b5e0118b4e2183823a557e75082d96d3",
+          "md5": "75f140bc53cff1e3a805e2396d37ed56"
+        }
+      ]
+    },
+    {
+      "name": "desktopSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "lmbridge-kmp-speech-desktop-0.2.1-sources.jar",
+          "url": "kmp-speech-desktop-0.2.1-sources.jar",
+          "size": 17797,
+          "sha512": "dbc6118641b0818563de7e439e48d62dbf588af1cc5a9fada32e63b134fd91b2772f6e422b760942470a94c651d2cce74a247bfd9a442dbd366bc2eb831c2a75",
+          "sha256": "513f24ee01145d25af328834259d90e0f928b86dabdf5870e29e305e49834062",
+          "sha1": "172af2e9ff62df3b273b8e7663bf1d6c1ac3c2e1",
+          "md5": "c79184bb2401089cc4bbe518d2bf2814"
+        }
+      ]
+    }
+  ]
+}
