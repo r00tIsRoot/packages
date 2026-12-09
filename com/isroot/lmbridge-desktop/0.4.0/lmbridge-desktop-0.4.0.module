@@ -1,0 +1,151 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../lmbridge/0.4.0/lmbridge-0.4.0.module",
+    "group": "com.isroot",
+    "module": "lmbridge",
+    "version": "0.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "desktopApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot",
+          "module": "lmbridge-core",
+          "version": {
+            "requires": "0.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-desktop-0.4.0.jar",
+          "url": "lmbridge-desktop-0.4.0.jar",
+          "size": 139712,
+          "sha512": "585020126aafe60d167b89f5c77dc9dbfb5c1f1fcdcb7380e8c075cb240c17a00a0a118df11ac6401360a58c11023d4833d032aab0bdb3b305f04c8ef9b6af0a",
+          "sha256": "44354792678433e3d708da4b18c9fd74acceb4cf35a4c3ded2ba844e591a2b4c",
+          "sha1": "8d8bff5ad1c3d0a7eb3ac8cb750b22c380e30364",
+          "md5": "a859af0915be6984384bba46aae07477"
+        }
+      ]
+    },
+    {
+      "name": "desktopRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot",
+          "module": "lmbridge-core",
+          "version": {
+            "requires": "0.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.google.ai.edge.litertlm",
+          "module": "litertlm-jvm",
+          "version": {
+            "requires": "0.18.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-serialization-json",
+          "version": {
+            "requires": "1.9.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.8.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-desktop-0.4.0.jar",
+          "url": "lmbridge-desktop-0.4.0.jar",
+          "size": 139712,
+          "sha512": "585020126aafe60d167b89f5c77dc9dbfb5c1f1fcdcb7380e8c075cb240c17a00a0a118df11ac6401360a58c11023d4833d032aab0bdb3b305f04c8ef9b6af0a",
+          "sha256": "44354792678433e3d708da4b18c9fd74acceb4cf35a4c3ded2ba844e591a2b4c",
+          "sha1": "8d8bff5ad1c3d0a7eb3ac8cb750b22c380e30364",
+          "md5": "a859af0915be6984384bba46aae07477"
+        }
+      ]
+    },
+    {
+      "name": "desktopSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "lmbridge-desktop-0.4.0-sources.jar",
+          "url": "lmbridge-desktop-0.4.0-sources.jar",
+          "size": 36683,
+          "sha512": "b351d1638a9248d16541c36e171e0d19d0a640bcabb787c29f6aecffcc332e71c389535325fbd67fba2e989fbbb81b41a5b17b9df8acb7bdda4b525ec05e373f",
+          "sha256": "5867c1281a7db29f6245ecc04104131dbcf9719ef85f8d7a6f8f31e711b6c90f",
+          "sha1": "bb8cb2a3557cfd5bb99b415775a232eacc26ea86",
+          "md5": "be6e474368991d15298dbed82bf74218"
+        }
+      ]
+    }
+  ]
+}

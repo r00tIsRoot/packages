@@ -1,0 +1,158 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../lmbridge-speech/0.4.0/lmbridge-speech-0.4.0.module",
+    "group": "com.isroot",
+    "module": "lmbridge-speech",
+    "version": "0.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "desktopApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot",
+          "module": "lmbridge-core",
+          "version": {
+            "requires": "0.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-speech-desktop-0.4.0.jar",
+          "url": "lmbridge-speech-desktop-0.4.0.jar",
+          "size": 80401,
+          "sha512": "d7ccc49ec59413467c5f6f5541f60bf6479f5d5e340896c37acc17aad54029809b1ceaf98270e93be3ceff1026067bb5ae2b3b9ffad0e915ac9efaeda713f089",
+          "sha256": "e616419aadc865e880ab100bd7d18f1b59620236fb9c91a12b32cbcf3e750f0c",
+          "sha1": "52d5a3cf67508d0dd069d1b420582096b5f2a9d6",
+          "md5": "f4cd072b5c336b99f0dd781cc8dadc99"
+        }
+      ]
+    },
+    {
+      "name": "desktopRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot",
+          "module": "lmbridge-core",
+          "version": {
+            "requires": "0.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-jvm",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-native-osx-aarch64",
+          "version": {
+            "requires": "2.0.1-ort1.32.0"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-native-osx-x64",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-native-linux-x64",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-native-linux-aarch64",
+          "version": {
+            "requires": "2.0.1"
+          }
+        },
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-native-win-x64",
+          "version": {
+            "requires": "2.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-speech-desktop-0.4.0.jar",
+          "url": "lmbridge-speech-desktop-0.4.0.jar",
+          "size": 80401,
+          "sha512": "d7ccc49ec59413467c5f6f5541f60bf6479f5d5e340896c37acc17aad54029809b1ceaf98270e93be3ceff1026067bb5ae2b3b9ffad0e915ac9efaeda713f089",
+          "sha256": "e616419aadc865e880ab100bd7d18f1b59620236fb9c91a12b32cbcf3e750f0c",
+          "sha1": "52d5a3cf67508d0dd069d1b420582096b5f2a9d6",
+          "md5": "f4cd072b5c336b99f0dd781cc8dadc99"
+        }
+      ]
+    },
+    {
+      "name": "desktopSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "lmbridge-speech-desktop-0.4.0-sources.jar",
+          "url": "lmbridge-speech-desktop-0.4.0-sources.jar",
+          "size": 18719,
+          "sha512": "77e7566e1bfb901ed737cc468287be490fc98feae14502ddf903a6fd43b3609265de0919d0cc9957f486665644011b8a79a2b68e25e1c6ee99abd03b98ff514a",
+          "sha256": "9fd410a8e0361cee0e1f7324dac76b8cbc8c3af477b93356a2d0c56424f1633f",
+          "sha1": "077fcb4607feff854d0d4396717a2cbfbf516161",
+          "md5": "b793621108a6f5b2e1dfe8eac99e262f"
+        }
+      ]
+    }
+  ]
+}

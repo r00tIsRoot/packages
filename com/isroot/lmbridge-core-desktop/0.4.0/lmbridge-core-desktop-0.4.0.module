@@ -1,0 +1,130 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../lmbridge-core/0.4.0/lmbridge-core-0.4.0.module",
+    "group": "com.isroot",
+    "module": "lmbridge-core",
+    "version": "0.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "desktopApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-core-desktop-0.4.0.jar",
+          "url": "lmbridge-core-desktop-0.4.0.jar",
+          "size": 60667,
+          "sha512": "499e8e351168db6dc3c0a7f785c3a3c816b981b4bbcabcb3441ddb47f9223ea4543b1a37bcba3d1dc973bae3b3d8982d6b1231bc4ca0ace708491c4c29a12991",
+          "sha256": "61a40ea310036d395ce5bbf18adb849363edeece07c19bf3e7648dcc6eb6a147",
+          "sha1": "66e7005300e047b1bd89468b71d0c1b20fe025c6",
+          "md5": "7f658c7c2bf25bb925e5ece5660a0d2f"
+        }
+      ]
+    },
+    {
+      "name": "desktopRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-core-desktop-0.4.0.jar",
+          "url": "lmbridge-core-desktop-0.4.0.jar",
+          "size": 60667,
+          "sha512": "499e8e351168db6dc3c0a7f785c3a3c816b981b4bbcabcb3441ddb47f9223ea4543b1a37bcba3d1dc973bae3b3d8982d6b1231bc4ca0ace708491c4c29a12991",
+          "sha256": "61a40ea310036d395ce5bbf18adb849363edeece07c19bf3e7648dcc6eb6a147",
+          "sha1": "66e7005300e047b1bd89468b71d0c1b20fe025c6",
+          "md5": "7f658c7c2bf25bb925e5ece5660a0d2f"
+        }
+      ]
+    },
+    {
+      "name": "desktopSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "lmbridge-core-desktop-0.4.0-sources.jar",
+          "url": "lmbridge-core-desktop-0.4.0-sources.jar",
+          "size": 14409,
+          "sha512": "0fbae1cf87b2b116268113e7a9c6bf50ec63e8f4c17ef0576852f52d453057e96d54b9483ece87d3d1021211f131eec825c79cf010834da6e88df60509aba1de",
+          "sha256": "f92dfd1ab47d94a66ec3eccc8409302ae75e250735b89c2da9d2548ad14456de",
+          "sha1": "39c0d6b272f8f6ec833d8bf83fa9edad2ec6d416",
+          "md5": "47e4a01f94acab41e11dda2e731acc0f"
+        }
+      ]
+    }
+  ]
+}

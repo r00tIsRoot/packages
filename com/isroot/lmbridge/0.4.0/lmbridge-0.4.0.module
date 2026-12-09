@@ -1,0 +1,181 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.isroot",
+    "module": "lmbridge",
+    "version": "0.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot",
+          "module": "lmbridge-core",
+          "version": {
+            "requires": "0.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-metadata-0.4.0.jar",
+          "url": "lmbridge-0.4.0.jar",
+          "size": 802,
+          "sha512": "d6107124650b5f7103b430b2f08d3ed7ea8a5381acfa9320946e3de397d8d91dfa442c5da6923ff91cfbd9fe028017043daccc3878ba50e9cee65fc562739c93",
+          "sha256": "4a56f63179e60177666f4ef41f90b27d1f868b7a1fbbe91f0388480aa65b68d6",
+          "sha1": "817a20739b709eafc0cf3e310b90b4c042c03d2e",
+          "md5": "1e1bce7d9046938e321cc0de9aa741aa"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "lmbridge-kotlin-0.4.0-sources.jar",
+          "url": "lmbridge-0.4.0-sources.jar",
+          "size": 34417,
+          "sha512": "2ec958e0a424aefeeee26f1113ddc58615f5369c83f52f486a4f4af26271dc2a2d8415f078921194920675b6e068e470747b5d3e869518955084170439aa8d2b",
+          "sha256": "d746917aafa9edbc7df11fddd920eedc1aa00064f5aadf9ff6161d139a89c236",
+          "sha1": "3c621ea8c4866e1f4ec4f39c8b016d865d2a20db",
+          "md5": "18c0b2ec2658f5f1fb94d5816a1e6439"
+        }
+      ]
+    },
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../lmbridge-android/0.4.0/lmbridge-android-0.4.0.module",
+        "group": "com.isroot",
+        "module": "lmbridge-android",
+        "version": "0.4.0"
+      }
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../lmbridge-android/0.4.0/lmbridge-android-0.4.0.module",
+        "group": "com.isroot",
+        "module": "lmbridge-android",
+        "version": "0.4.0"
+      }
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "available-at": {
+        "url": "../../lmbridge-android/0.4.0/lmbridge-android-0.4.0.module",
+        "group": "com.isroot",
+        "module": "lmbridge-android",
+        "version": "0.4.0"
+      }
+    },
+    {
+      "name": "desktopApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../lmbridge-desktop/0.4.0/lmbridge-desktop-0.4.0.module",
+        "group": "com.isroot",
+        "module": "lmbridge-desktop",
+        "version": "0.4.0"
+      }
+    },
+    {
+      "name": "desktopRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../lmbridge-desktop/0.4.0/lmbridge-desktop-0.4.0.module",
+        "group": "com.isroot",
+        "module": "lmbridge-desktop",
+        "version": "0.4.0"
+      }
+    },
+    {
+      "name": "desktopSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../lmbridge-desktop/0.4.0/lmbridge-desktop-0.4.0.module",
+        "group": "com.isroot",
+        "module": "lmbridge-desktop",
+        "version": "0.4.0"
+      }
+    }
+  ]
+}
