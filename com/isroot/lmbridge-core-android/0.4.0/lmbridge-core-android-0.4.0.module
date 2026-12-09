@@ -1,0 +1,170 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../lmbridge-core/0.4.0/lmbridge-core-0.4.0.module",
+    "group": "com.isroot",
+    "module": "lmbridge-core",
+    "version": "0.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.8.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-core-release.aar",
+          "url": "lmbridge-core-android-0.4.0.aar",
+          "size": 52929,
+          "sha512": "f4d7d295239887a9b2f14528326cc74047386f23913d4c5d8b2062aa9989e7112168e93ce2f3de77357c2cfc63728920534368cf85f893417760df85b9478d75",
+          "sha256": "8c7c8bfd77c7dc2b1a8ab0848e1a2e70a725097a412655cc6bbbe2ebe77a8df3",
+          "sha1": "5dd21fbc0febc15d5385f9e7f032e69a951b09ad",
+          "md5": "f96c6d7aa52a304c278507b666408cd3"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-io-core",
+          "version": {
+            "requires": "0.8.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-core-release.aar",
+          "url": "lmbridge-core-android-0.4.0.aar",
+          "size": 52929,
+          "sha512": "f4d7d295239887a9b2f14528326cc74047386f23913d4c5d8b2062aa9989e7112168e93ce2f3de77357c2cfc63728920534368cf85f893417760df85b9478d75",
+          "sha256": "8c7c8bfd77c7dc2b1a8ab0848e1a2e70a725097a412655cc6bbbe2ebe77a8df3",
+          "sha1": "5dd21fbc0febc15d5385f9e7f032e69a951b09ad",
+          "md5": "f96c6d7aa52a304c278507b666408cd3"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "lmbridge-core-android-0.4.0-sources.jar",
+          "url": "lmbridge-core-android-0.4.0-sources.jar",
+          "size": 13919,
+          "sha512": "be7a15c6aed1adeff5e0214c4f4faebec11fb9ef43017a74ac88ad396bb03628b93497b7a1cb65a24892661b227f85ba0bdcb32a6bca17082405ba24a65f8b3e",
+          "sha256": "ac27c768c85f0afbeed08f91d7e370211365bc90bd892ff000c201926f626779",
+          "sha1": "cfe9956d8bfd0802483dfeca86bf247fccc7240e",
+          "md5": "b27d27a087eb6aa9a5c43afe9273987d"
+        }
+      ]
+    }
+  ]
+}

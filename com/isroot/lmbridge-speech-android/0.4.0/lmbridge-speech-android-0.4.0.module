@@ -1,0 +1,163 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../lmbridge-speech/0.4.0/lmbridge-speech-0.4.0.module",
+    "group": "com.isroot",
+    "module": "lmbridge-speech",
+    "version": "0.4.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot",
+          "module": "lmbridge-core",
+          "version": {
+            "requires": "0.4.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-speech-release.aar",
+          "url": "lmbridge-speech-android-0.4.0.aar",
+          "size": 75534,
+          "sha512": "e0873d8e7dc85804d7a8fd00756cdd16d317b164472032f42aa4da8fec795ef2542a1206163b41cadff865f3335aae0d89c63b6115dfa37487278786073b8212",
+          "sha256": "06db5a062348d283b6cb830a5278da5fea15c6687cc0cb71869f1bac22dd73e8",
+          "sha1": "8c16b8f1dca773548639eb22e2ae4c8e9b3ccc66",
+          "md5": "0e01cbf132442a91c29c5c69d09bdcef"
+        }
+      ]
+    },
+    {
+      "name": "releaseRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "com.isroot.lmbridge-kmp.thirdparty",
+          "module": "sherpa-onnx-android",
+          "version": {
+            "requires": "2.0.1"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "com.isroot",
+          "module": "lmbridge-core",
+          "version": {
+            "requires": "0.4.0"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.21"
+          },
+          "excludes": [
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-stdlib-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-common"
+            },
+            {
+              "group": "org.jetbrains.kotlin",
+              "module": "kotlin-test-annotations-common"
+            }
+          ]
+        }
+      ],
+      "files": [
+        {
+          "name": "lmbridge-speech-release.aar",
+          "url": "lmbridge-speech-android-0.4.0.aar",
+          "size": 75534,
+          "sha512": "e0873d8e7dc85804d7a8fd00756cdd16d317b164472032f42aa4da8fec795ef2542a1206163b41cadff865f3335aae0d89c63b6115dfa37487278786073b8212",
+          "sha256": "06db5a062348d283b6cb830a5278da5fea15c6687cc0cb71869f1bac22dd73e8",
+          "sha1": "8c16b8f1dca773548639eb22e2ae4c8e9b3ccc66",
+          "md5": "0e01cbf132442a91c29c5c69d09bdcef"
+        }
+      ]
+    },
+    {
+      "name": "releaseSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "lmbridge-speech-android-0.4.0-sources.jar",
+          "url": "lmbridge-speech-android-0.4.0-sources.jar",
+          "size": 18651,
+          "sha512": "dbbcf0a98a5b852198c9527a82bdb6d97f3cc2d21caa551a138835d3fc1647ce6218a48e855f6f9360fbeb55e0b64bef590c263aa2006b8dad96cc8d53b530d1",
+          "sha256": "6a272a49e4ff60e63bc83ac41750876412837cf1adf38bb8341b01d1fca0fc2f",
+          "sha1": "f0fed2eb8223d012d8e97adfe984c56dcb0e7831",
+          "md5": "c4aa0fdfaaf24ba2767c912455e41001"
+        }
+      ]
+    }
+  ]
+}
