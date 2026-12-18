@@ -7,8 +7,8 @@
 
 ## 내려받기
 
-- **최신: [OnDoAgent-0.1.1.apk](apk/OnDoAgent-0.1.1.apk)** (31.5MB, 2026-12-18)
-- SHA-256: `5ee0d3d4a1532f38dcd10a797101ce96fdb8b2a8cbc568c2aa1185824f19ad48`
+- **최신: [OnDoAgent-0.1.2.apk](apk/OnDoAgent-0.1.2.apk)** (31.5MB, 2026-12-18)
+- SHA-256: `97ab672a197aad6014aee63f3bff3e3b86c94e89784f0139be950fa9f8211de6`
 
 ## 설치
 
